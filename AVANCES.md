@@ -5,33 +5,17 @@ reiniciar el equipo.
 
 - **Ubicación:** `C:\Users\EQUIPO\Documents\Ucompensar\7mo Semestre\Desarrollo apps hibridas\RodApp_Hibrido`
 - **Stack:** Ionic 8 (standalone) + Angular 18 (standalone, sin NgModules) + Capacitor 6 + Supabase (backend único). Estado con signals.
-- **Última actualización:** 2026-09-06
+- **Última actualización:** 2026-12-12
 
 ---
 
 ## 1. Estado de Git (IMPORTANTE al reiniciar)
 
-- Repo inicializado. Rama por defecto renombrada a `main`.
-- **Rama de trabajo actual: `Oscar`** — se sigue trabajando aquí.
-- `main` y `Oscar` parten del mismo commit inicial `75a0afd`
-  *"Primer commit: base del proyecto hibrido RodApp…"*.
-- **El `git push` está PENDIENTE** (lo bloquea el clasificador de permisos de
-  Claude Code, por ser una acción hacia un repo externo). Falta también añadir
-  el remoto.
-
-### Para subir todo (ejecutar manualmente en la terminal)
-
-```bash
-cd "C:\Users\EQUIPO\Documents\Ucompensar\7mo Semestre\Desarrollo apps hibridas\RodApp_Hibrido"
-git remote add origin https://github.com/newolad/RodApp_Hibrido.git
-git push -u origin main
-git push -u origin Oscar
-```
-
-> Remoto previsto: `https://github.com/newolad/RodApp_Hibrido.git` (coincide con
-> la cuenta y con lo que figuraba en el proyecto `rodapp-ionic-core`). Si `main`
-> remoto ya tiene historia, evaluar `git push -u origin main --force`
-> (según `GEMINI.md` del proyecto anterior, el usuario prefiere force-push).
+- Remoto: `https://github.com/newolad/RodApp_Hibrido.git` — **ya subido** (`main`).
+- Rama por defecto: `main`. Las mejoras se trabajan en ramas aparte y se
+  integran a `main`.
+- `package-lock.json` re-sincronizado con `package.json` (2026-12-12): ahora
+  `npm ci` funciona en una instalación limpia.
 
 ---
 
@@ -103,7 +87,7 @@ Placeholders comparten `SectionPlaceholderComponent` (coherencia visual).
 ## 3. Lo que está PENDIENTE
 
 ### Bloqueado / requiere acción del usuario
-1. **`git push`** de `main` y `Oscar` → comandos en §1.
+1. ~~`git push`~~ — hecho.
 2. **7 PNG individuales por vista** para el manual (`mockups/manual/`): se cortó
    por el **límite de llamadas MCP del plan Starter de Figma**. Opciones:
    reintentar cuando se reinicie el límite, exportarlos a mano desde Figma
@@ -140,10 +124,10 @@ Perfil: editar, ajustes, seguridad, acerca de (4) · Admin de usuarios (2).
 
 1. Abrir el proyecto en VS Code:
    `code "C:\Users\EQUIPO\Documents\Ucompensar\7mo Semestre\Desarrollo apps hibridas\RodApp_Hibrido"`
-2. Verificar rama: `git branch` → debe estar en **`Oscar`**.
-3. (Si no se corrió el push) ejecutar los comandos de §1.
+2. `git pull` en la rama de trabajo y `npm ci`.
+3. Revisar la sección de deuda técnica en `CLAUDE.md`.
 4. `npm start` para levantar la app en web.
-5. Continuar por: subir a GitHub → esquema de Supabase → construir las vistas
+5. Continuar por: esquema de Supabase → construir las vistas
    pendientes siguiendo `mockups/VISTAS.md`.
 
 ## 5. Estructura del código
